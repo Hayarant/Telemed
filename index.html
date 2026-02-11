@@ -1,0 +1,526 @@
+<!-- HTML5 -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<html>
+
+<head>
+    <title>
+        [NOME_EMPRESA] telemedicina consultas médicas ao vivo pelo computador ou celular
+    </title>
+</head>
+<link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon_io/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon_io/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon_io/favicon-16x16.png">
+<link rel="manifest" href="assets/images/favicon_io/site.webmanifest">
+<!-- Jquery -->
+<script src="assets/plugins/jquery/jquery-3.1.1.min.js"></script>
+<script src="assets/plugins/jquery/jquery-ui.min.js"></script>
+<script src="assets/plugins/jquery/jquery-ui.custom.min.js"></script>
+<!-- BOOTSTRAP -->
+<link rel="stylesheet" type="text/css" href="assets/plugins/jquery/jquery-ui.min.css">
+<link rel="stylesheet" type="text/css" href="assets/plugins/bootstrap/css/bootstrap.min.css">
+<script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+<!-- SWEET ALERT -->
+<link rel="stylesheet" type="text/css" href="assets/plugins/sweetalert2/sweetalert2.min.css">
+<script src="assets/plugins/sweetalert2/sweetalert2.min.js"></script>
+<!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
+    integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+<!-- Index css -->
+<link rel="stylesheet" type="text/css" href="assets/css/wave.css?v=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+HK&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="assets/css/index.css?v=1.0">
+<!-- AOS  -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<style>
+    .descpassos {
+        font-size: 15px;
+        line-height: 16px;
+        text-align: left;
+    }
+
+    .logopassos {
+        color: #2c6aa0;
+        font-size: 40px;
+        display: block;
+    }
+
+    .titulopassos {
+        font-weight: bolder;
+        line-height: 19px;
+        font-size: 18px;
+    }
+</style>
+
+<body>
+    <main style="overflow-x: hidden;">
+        <button onclick="topFunction()" id="myBtn" title="Go to top"><i class="fas fa-chevron-up"></i></button>
+        <a class="whats-app" title="Go to top" role="button" href="#" target="_blank">
+            <span>Duvidas?</span>
+            <img src="assets/images/whatsapp.png" alt="Logo">
+        </a>
+        <div class="row nav-font">
+            <div class="col-sm-12">
+                <nav class="navbar fixed-top navbar-expand-lg nav-bg">
+                    <a style="position: relative; top: -8px" class="navbar-brand" href="javascript:topFunction()"><img
+                            style="width: 200px;height: auto;margin: 15 0 0 0;filter:brightness(99999999);"
+                            src="assets/images/marca.png" alt="Logo"></a>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse"
+                        data-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"><i class="fas fa-bars"></i></span>
+                    </button>
+                    <div class="collapse  navbar-collapse" id="navbarTogglerDemo01">
+                        <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active nav-a" href="javascript:topFunction()">HOME</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-a" href="#about-us">QUEM SOMOS</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-a" href="medico">BUSCAR MÉDICOS</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-a" href="#faleConosco">FALE CONOSCO</a>
+                            </li>
+                        </ul>
+                        <div class="btn-group dropleft">
+                            <button type="button" class="btn btn-main-color dropdown-toggle" data-toggle="dropdown"
+                                aria-haspopup="true" aria-expanded="false">
+                                Area de Login
+                            </button>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="medico">Área do médico</a>
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="laboratorio">Área do laborátorio</a>
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="paciente">Área do paciente</a>
+                            </div>
+                        </div>
+                        <!--                        <button class="btn btn-main-color" type="submit">Area de Login</button>-->
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <div id="slide" class="row full-div">
+            <br>
+            <div class="col-md-12 h-100">
+                <div id="carouselExampleSlidesOnly" class="carousel slide h-100" data-ride="carousel">
+                    <div class="carousel-inner h-100">
+                        <div class="carousel-item active">
+                            <img src="assets/images/bg-5.jpg" class="d-block w-100 c-img img-1 h-100" alt="...">
+                            <img src="assets/images/fund-resp.jpg" class="d-block w-100 c-img img-2" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/images/bg-6.jpg" class="d-block w-100 c-img img-1 h-100" alt="...">
+                            <img src="assets/images/fund-resp.jpg" class="d-block w-100 c-img img-2" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/images/bg-4.jpg" class="d-block w-100 c-img img-1 h-100" alt="...">
+                            <img src="assets/images/fund-resp.jpg" class="d-block w-100 c-img img-2" alt="...">
+                        </div>
+                        <div class="carousel-caption position-absolute" style="top: 0;">
+                            <img style="margin: 30 0 0 0;max-width:320px;height:auto!important" class="slide-logo"
+                                src="assets/images/logoslogan2.png" alt="Logo Telemedicina">
+                            <div style="
+                                position: absolute;
+                                text-shadow: 3px 3px 2px #474747;
+                                width: 100%;
+                                margin: 30 0 0 0;">
+                                <h4><b class="slide-telemedicina">TELEMEDICINA</b></h4>
+                                <h5><b class="slide-texto-secundario">Consultas Médicas ao vivo pelo</b></h5>
+                                <h5><b class="slide-texto-secundario">computador ou celular</b></h5>
+                            </div>
+                        </div>
+
+                        <div class="carousel-caption d-md-block" style="top: 70%">
+                            <!--<a class="btn btn-full-main-color btn-lg" style="margin: 2px" role="button" href="paciente"><i class="far fa-calendar-alt"></i> Agendar consulta</a>-->
+                            <a class="btn btn-full-main-color btn-lg" style="margin: 2px" role="button"
+                                href="paciente"><i class="fas fa-user"></i> Sou paciente</a>
+                            <a class="btn btn-full-main-color btn-lg" style="margin: 2px" role="button" href="medico"><i
+                                    class="fas fa-stethoscope"></i> Sou médico</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="responsive"
+            style="background-image: url('assets/images/responsive-bg2.jpg');background-repeat: no-repeat;background-size: cover"
+            class="row full-div">
+            <br>
+            <div class="col-sm-12 mt-5 text-center">
+                <img style="width: 45%;height: 25%" src="assets/images/logo-solo.png" alt="Logo">
+                <img class="img-fluid" src="assets/images/marca2.png" alt="Logo">
+            </div>
+
+            <div class="col-sm-12 text-center mt-5 text-light" style="text-shadow: 3px 3px 2px #474747;">
+                <h4><b class="slide-telemedicina">TELEMEDICINA</b></h4>
+                <h5><b class="slide-texto-secundario">Consultas Médicas ao vivo pelo</b></h5>
+                <h5><b class="slide-texto-secundario">computador ou celular</b></h5>
+            </div>
+
+            <div class="col-sm-12 text-center mt-3">
+                <a class="btn btn-full-main-color btn-md" style="margin: 2px" role="button" href="paciente"><i
+                        class="fas fa-user"></i> Sou paciente</a>
+                <a class="btn btn-full-main-color btn-md" style="margin: 2px" role="button" href="medico"><i
+                        class="fas fa-stethoscope"></i> Sou médico</a>
+            </div>
+        </div>
+        <!--        QUEM SOMOS-->
+        <div class="row" id="about-us">
+            <div class="col-sm-12">
+                <div class="card sobre-nos-corpo">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-sm-6" data-aos="fade-right" style="text-align: center;">
+                                <img class="img-fluid how-to-img" src="assets/images/bg-call.png" alt="Logo">
+                            </div>
+
+                            <div class="col-sm-6" data-aos="fade-left" style="padding-top:50px">
+
+                                <h3>SOMOS A [NOME_EMPRESA] TELEMEDICINA</h3>
+                                <br>
+
+                                <p style="font-size: 20px">
+                                    <b>[NOME_EMPRESA]</b> é uma plataforma exclusiva de atendimento e consultas médicas
+                                    online e ao vivo por meio do
+                                    computador , celular ou tablet. Além da facilidade de agendamento de consultas e do
+                                    atendimento rápido, nos casos onde o paciente
+                                    necessite de uma consulta médica num curto espaço de tempo, a telemedicina da
+                                    <b>[NOME_EMPRESA]</b> disponibiliza agenda aberta
+                                    24h, e médicos que poderão lhe atender prontamente.
+                                </p>
+
+                                <br>
+
+                                <p style="font-size: 20px" class="melhor-de-tudo">
+                                    <b>E o melhor:</b> sem sair de casa e por um preço acessível.
+                                </p>
+
+                                <br>
+                                <div class="text-center">
+                                    <a class="btn btn-full-main-color btn-md" style="margin: 2px" role="button"
+                                        href="paciente"><i class="fas fa-user"></i> Sou paciente</a>
+                                    <a class="btn btn-full-main-color btn-md" style="margin: 2px" role="button"
+                                        href="medico"><i class="fas fa-stethoscope"></i> Sou médico</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--        COMO FUNCIONA-->
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="wave">
+
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="card como-funciona">
+                    <div class="card-body">
+                        <h4 style="color: white">COMO FUNCIONA</h4>
+                        <div class="w-100">
+                            <hr style="color: white">
+                        </div>
+                        <div class="row offset-sm-1">
+                            <div class="col-sm-2 mr-sm-2 card" style="padding: 0px;" data-aos="zoom-in">
+                                <div class="card-body">
+                                    <i class="fas fa-calendar-alt logopassos"></i><br>
+                                    <p class="titulopassos"><b>Agende</b></p>
+                                    <p class="descpassos">Agende sua consulta com um especialista de forma rápida e
+                                        fácil.</p>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-2 mr-sm-2 card" style="padding: 0px;" data-aos="zoom-in"
+                                data-aos-delay="100">
+                                <div class="card-body">
+                                    <i class="fas fa-credit-card logopassos"></i><br>
+                                    <p class="titulopassos"><b>Pague</b></p>
+                                    <p class="descpassos">Pagamento online por boleto ou cartão de crédito, tudo do
+                                        conforto de sua casa com segurança.</p>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-2 mr-sm-2 card" style="padding: 0px;" data-aos="zoom-in"
+                                data-aos-delay="200">
+                                <div class="card-body">
+                                    <i class="fas fa-video logopassos"></i><br>
+                                    <p class="titulopassos"><b>Conecte-se</b></p>
+                                    <p class="descpassos">Por meio de vídeo conferência, compareça a sua consulta, em um
+                                        ambiente seguro sem interrupções</p>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-2 mr-sm-2 card" style="padding: 0px;" data-aos="zoom-in"
+                                data-aos-delay="300">
+                                <div class="card-body">
+                                    <i class="fas fa-file-alt logopassos"></i><br>
+                                    <p class="titulopassos"><b>Receita</b></p>
+                                    <p class="descpassos">Receba a receita online com tranquilidade e facilidade, de
+                                        forma rápida na sua área do cliente</p>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-2 mr-sm-2 card" style="padding: 0px;" data-aos="zoom-in"
+                                data-aos-delay="400">
+                                <div class="card-body">
+                                    <i class="fas fa-retweet logopassos"></i><br>
+                                    <p class="titulopassos"><b>Retorno</b></p>
+                                    <p class="descpassos">Com a mesma tranquilidade do atendimento inicial, agende um
+                                        retorno!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--TODO ATIVAR QUANDO SOLICITADO -->
+        <!--        <div class="row">-->
+        <!--            <div class="col-sm-12">-->
+        <!--                <div class="card especialidades">-->
+        <!--                    <div class="card-body">-->
+        <!--                        <h4>ESPECIALIDADES</h4>-->
+        <!--                        <div class="w-100">-->
+        <!--                            <hr>-->
+        <!--                        </div>-->
+
+        <!--                        <div class="row  offset-sm-3">-->
+        <!--                            <div class="col-sm-4" style="text-align: center">-->
+        <!--                                <p><a href="#">ESPECIALISTAS E CLÍNICAS</a></p>-->
+        <!--                                <hr>-->
+        <!--                                <p><a href="#">Oftalmologista</a></p>-->
+        <!--                                <p><a href="#">Dentista</a></p>-->
+        <!--                                <p><a href="#">Ginecologista</a></p>-->
+        <!--                                <p><a href="#">Dermatologista</a></p>-->
+        <!--                                <p><a href="#">Otorrinolaringologista</a></p>-->
+        <!--                                <p><a href="#">Clínico Geral</a></p>-->
+        <!--                                <p><a href="#">Ortopedista</a></p>-->
+        <!--                                <p><a href="#">Endocrinologista</a></p>-->
+        <!--                                <p><a href="#">Cardiologista</a></p>-->
+        <!--                                <p><a href="#">Urologista</a></p>-->
+        <!--                            </div>-->
+
+        <!--                            <div class="col-sm-4" style="text-align: center">-->
+        <!--                                <p><a href="#">ESPECIALIDADES E PROCEDIMENTOS</a></p>-->
+        <!--                                <hr>-->
+        <!--                                <p><a href="#">Prótese Dentária</a></p>-->
+        <!--                                <p><a href="#">Clareamento Dental</a></p>-->
+        <!--                                <p><a href="#">Radiografia Panorâmica</a></p>-->
+        <!--                                <p><a href="#">Tricologia</a></p>-->
+        <!--                                <p><a href="#">Teste Ergométrico</a></p>-->
+        <!--                                <p><a href="#">Endoscopia digestiva</a></p>-->
+        <!--                                <p><a href="#">RPG</a></p>-->
+        <!--                                <p><a href="#">Peeling</a></p>-->
+        <!--                                <p><a href="#">Bichectomia</a></p>-->
+        <!--                                <p><a href="#">Cirurgia Bariátrica</a></p>-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--            </div>-->
+        <!--        </div>-->
+
+        <!--&lt;!&ndash;        DEPOIMENTOS&ndash;&gt;-->
+        <!--        <div class="row">-->
+        <!--            <div class="col-sm-12">-->
+        <!--                <div style="background: linear-gradient(to right, #fff, #fff);" class="wave">-->
+
+        <!--                </div>-->
+        <!--            </div>-->
+        <!--        </div>-->
+        <!--        <div class="row">-->
+        <!--            <div class="col-sm-12">-->
+        <!--                <div class="card depoimentos">-->
+        <!--                    <div class="card-body">-->
+        <!--                        <div class="row">-->
+        <!--                            <div class="col-sm-4 m-5 offset-2">-->
+        <!--                                <div id="carousel2" style="" class="carousel slide mr-2" data-ride="carousel">-->
+        <!--                                    <ol class="carousel-indicators">-->
+        <!--                                        <li data-target="#carousel2" data-slide-to="0" class="active"></li>-->
+        <!--                                        <li data-target="#carousel2" data-slide-to="1"></li>-->
+        <!--                                        <li data-target="#carousel2" data-slide-to="2"></li>-->
+        <!--                                    </ol>-->
+        <!--                                    <div style="border:1px solid #fff" class="carousel-inner">-->
+        <!--                                        <div class="carousel-item active">-->
+        <!--                                            <img src="assets/images/depoimento-1.jpg" class="d-block w-100" alt="...">-->
+        <!--                                            <div class="carousel-caption d-none d-md-block">-->
+        <!--                                                <h5>IGUALZINHO NO CONSULTÓRIO</h5>-->
+        <!--                                                <p>"Embora esteja falando pela tela e câmera do computador o ambiente é igual ao do consultório médico"</p>-->
+        <!--                                            </div>-->
+        <!--                                        </div>-->
+        <!--                                        <div class="carousel-item">-->
+        <!--                                            <img src="assets/images/depoimento-1.jpg" class="d-block w-100" alt="...">-->
+        <!--                                            <div class="carousel-caption d-none d-md-block">-->
+        <!--                                                <h5>IGUALZINHO NO CONSULTÓRIO</h5>-->
+        <!--                                                <p>"Embora esteja falando pela tela e câmera do computador o ambiente é igual ao do consultório médico"</p>-->
+        <!--                                            </div>-->
+        <!--                                        </div>-->
+        <!--                                        <div class="carousel-item">-->
+        <!--                                            <img src="assets/images/depoimento-1.jpg" class="d-block w-100" alt="...">-->
+        <!--                                            <div class="carousel-caption d-none d-md-block">-->
+        <!--                                                <h5>IGUALZINHO NO CONSULTÓRIO</h5>-->
+        <!--                                                <p>"Embora esteja falando pela tela e câmera do computador o ambiente é igual ao do consultório médico"</p>-->
+        <!--                                            </div>-->
+        <!--                                        </div>-->
+        <!--                                    </div>-->
+        <!--                                </div>-->
+        <!--                            </div>-->
+
+        <!--                            <div class="col-sm-4 m-5 offset-2">-->
+
+        <!--                                <h3 style="margin-top: 5%;"><b>DEPOIMENTOS</b></h3>-->
+        <!--                                <br>-->
+
+        <!--                                <p style="font-size: 20px">-->
+        <!--                                    Nada melhor do que você saber, com palavras próprias de usuários como é prático e eficiente a consulta online!-->
+        <!--                                </p>-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--            </div>-->
+        <!--        </div>-->
+
+        <div class="row" id="faleConosco">
+            <div class="col-sm-12">
+                <div class="card fale-conosco">
+                    <div class="card-body">
+                        <h4 style="text-align: center">FALE CONOSCO</h4>
+                        <div class="row offset-sm-2">
+                            <div class="col-sm-4">
+
+                                <p>Seu contato é muito importante para nós</p>
+                                <p>envie-nos um e-mail preenchendo os campos abaixo , e logo retornaremos o seu contato
+                                </p>
+                                <div class="form-group">
+                                    <div>
+                                        <label for="assunto">Assunto*:</label>
+                                        <input type="text" class="form-control" id="assunto" maxlength="45">
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <div>
+                                        <label for="nome">Nome*:</label>
+                                        <input type="text" class="form-control" id="nome">
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <div>
+                                        <label for="email">E-mail*:</label>
+                                        <input type="email" class="form-control" id="email">
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <div>
+                                        <label for="contato">Telefone de contato*:</label>
+                                        <input type="number" class="form-control" id="contato">
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <div>
+                                        <label for="comentario">Comentários*:</label>
+                                        <textarea class="form-control" id="comentario" rows="2"
+                                            maxlength="250"></textarea>
+                                    </div>
+                                </div>
+                                <span>* Campos obrigatorios</span>
+                                <br>
+                                <br>
+                                <a class="btn btn-main-color btn-block" role="button">Enviar</a>
+                            </div>
+                            <div class="col-sm-6">
+                                <img data-aos="flip-left" class="fale-conosco-img" src="assets/images/receive.jpg"
+                                    alt="Logo">
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="card footer">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-sm-8 social">
+                                <b>Siga-nos: </b>
+                                <a href="https://www.facebook.com/[NOME_EMPRESA]telemedicina/" target="_blank"><img
+                                        src="assets/images/facebook.png" alt="Logo"></a>
+                                <a href="https://www.instagram.com/[NOME_EMPRESA].telemedicina/" target="_blank"><img
+                                        src="assets/images/instagram.png" alt="Logo"></a>
+                                <a href="https://api.whatsapp.com/send?phone=12988304648" target="_blank"><img
+                                        src="assets/images/whatsapp.png" alt="Logo"></a>
+                                <a href="#" target="_blank"><img src="assets/images/twitter.png" alt="Logo"></a>
+                                <a href="#" target="_blank"><img src="assets/images/youtube.png" alt="Logo"></a>
+                                <a href="#" target="_blank"><img src="assets/images/linkedin.png" alt="Logo"></a>
+                            </div>
+
+                            <div class="col-sm-4">
+                                <img style="width: 200px;height: auto;" src="assets/images/marca2.png" alt="Logo">
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-sm-12">
+                                <p>São José dos Campos - SP, Brasil</p>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-sm-12">
+                                <p><a
+                                        href="mailto:[NOME_EMPRESA].telemedicina@gmail.com">[NOME_EMPRESA].telemedicina@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-sm-12 links">
+                                <div>
+                                    <a href="#">Política de privacidade &nbsp;</a>
+                                    <span> | </span>
+
+                                    <a href="#">&nbsp; Termos e condições &nbsp;</a>
+                                    <span> | </span>
+
+                                    <a href="#">&nbsp; Ética e Compliance &nbsp;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="card copy">
+                    <div class="card-body">
+                        <p>&copy; 2020 Todos os direitos reservados à [NOME_EMPRESA]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+<!--  AOS  -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script type="text/javascript" src="assets/js/index.js"></script>
+
+</html>

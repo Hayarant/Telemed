@@ -1,0 +1,250 @@
+.medicos{
+    background-color: var(--main-color);
+    min-height: 300px;
+}
+
+.medicos-text{
+    color: #fff;
+}
+
+.medicos-text .card{
+    text-align: left;
+    color: #1b1e21;
+}
+
+body{
+    margin: 0;
+    background-color: #ffffff!important;
+    background-image: url("../images/bg-pattern.png");
+    overflow-x: hidden;
+    font-family: 'Noto Sans HK', sans-serif !important;
+}
+
+
+:root {
+    --main-color: #2c6ba0;
+    --secondary-color: #eee;
+}
+
+.v-align{
+    display: flex;
+    align-items: center;
+}
+
+svg {
+    display: inline-block;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.container {
+    display: inline-block;
+    position: relative;
+    width: 100%;
+    padding-bottom: 100%;
+    vertical-align: middle;
+    overflow: hidden;
+}
+
+.btn-main-color{
+    border-color: var(--teal) !important;
+    color: #dddddd;
+}
+
+.btn-main-color:hover{
+    background-color: var(--teal) !important;
+    border-color: var(--teal) !important;
+    color: white;
+}
+
+.form-nav{
+    text-align: center;
+    /*margin-top: 0.5rem!important*/
+}
+
+.nav-bg{
+    background-color: var(--main-color) !important;
+    color: white;
+}
+
+.nav-a{
+    color: white !important;
+}
+
+.nav-a:hover{
+    color: #1b1e21;
+    font-weight: bold;
+}
+
+.nav-text-bg{
+    /*background-color: rgba(89,203,227,0.5);*/
+    background-color: rgba(0,0,0,0.5);
+}
+
+.carousel-caption{
+    right: 0!important;
+    left: 0!important;
+    bottom: 0px !important;
+}
+
+.sobre-nos-titulo{
+    background-color: var(--secondary-color);
+    text-align: center;
+    color: black;
+    border: 0;
+    border-radius: 0px !important;
+    min-height: 80px;
+}
+
+.sobre-nos-titulo h4{
+    line-height: 40px;
+}
+
+.sobre-nos-titulo hr{
+    width: 50%;
+}
+
+.sobre-nos-corpo{
+    background-color: var(--secondary-color);
+    text-align: justify;
+    color: #1b1e21;
+    border: 0;
+    border-radius: 0px !important;
+    min-height: 200px;
+}
+
+.como-funciona{
+    background-color: var(--main-color) !important;
+    text-align: center;
+    color: black;
+    border: 0;
+    border-radius: 0px !important;
+    min-height: 200px;
+}
+
+.como-funciona hr{
+    width: 50%;
+}
+
+.passos{
+    border: 1px solid #1bef01;
+    background-color: #1bef01;
+    display: inline-block;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    font-size: 30px;
+    font-family: 'Noto Sans HK', sans-serif;
+}
+
+
+.especialidades{
+    text-align: center;
+    color: black;
+    border: 0;
+    border-radius: 0px !important;
+    min-height: 80px;
+}
+
+.especialidades hr{
+    width: 50%;
+}
+
+.how-to-img{
+
+    max-height: 450px;
+}
+
+.melhor-de-tudo{
+    padding: 20px;
+    background-color: #6fbdbf;
+    color: white;
+    border-radius: 15px;
+    border:1px solid #6fbdbf;
+}
+
+.depoimentos{
+    border: 0;
+    border-radius: 0;
+    text-align: center;
+    background-color: var(--main-color);
+    color: #dddddd;
+}
+
+.footer{
+    background-color: #f4f4f4;
+    text-align: center;
+    border: 0;
+    border-radius: 0;
+}
+
+.social{
+    text-align: left;
+    font-size: 20px;
+}
+
+.social img{
+    height: 25px;
+    width: 25px;
+}
+
+.copy{
+    background-color: #1b1e21;
+    color: #dddddd;
+    text-align: center;
+    border: 0;
+    border-radius: 0;
+}
+
+
+.telemedicina{
+    border-radius:0;
+    border:0;
+    background-image: url("../images/bg-5.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    /*background-color: var(--main-color);*/
+    min-height: 600px;
+    color: #1b1e21;
+}
+
+.telemedicina h3{
+    font-weight: bold;
+    font-size: 55px;
+    font-family: 'Noto Sans HK', sans-serif !important;
+}
+
+.telemedicina p{
+    font-weight: bold;
+    font-size: 35px;
+    font-family: 'Noto Sans HK', sans-serif !important;
+}
+
+.telemedicina-texto .card{
+    background-color: rgba(255 , 255 , 255 , 0.7);
+    color: #1b1e21;
+}
+
+.telemedicina-texto{
+    background: #614385;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to left, rgba(81,99,149,0.6), rgba(97,67,133,0.5));
+    background: linear-gradient(to left, rgba(81,99,149,0.6), rgba(97,67,133,0.5));
+    color: var(--secondary-color);
+    text-align: left;
+}
+
+@media screen and (max-width: 768px) {
+    .navbar{border-bottom: 2px solid #1b1e21}
+
+    .telemedicina{
+        background-image: url("");
+        background-color: var(--main-color);
+    }
+
+    .telemedicina-texto{
+        background: var(--main-color);
+    }
+
+}
